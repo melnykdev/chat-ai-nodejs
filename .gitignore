@@ -1,0 +1,8 @@
+backups/
+
+logs/
+
+*.logbuilds/
+.env
+.env.*
+builds/.DS_Store

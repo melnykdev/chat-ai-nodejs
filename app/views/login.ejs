@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inici de sessió</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <script src="/js/login.js" defer></script>
+</head>
+
+<body class="auth-page">
+
+    <nav class="navbar">
+        <a href="/base/menu">
+            <img src="/imatges/icons/logo.png" width="40" height="40" alt="logo">
+        </a>
+        <a href="/base/register">Registre</a>
+
+        <button id="themeButton" class="theme-button" type="button" aria-label="Canviar tema">
+            <span class="material-icons" id="themeIcon">dark_mode</span>
+        </button>
+    </nav>
+
+    <main class="auth-container">
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <h1>Benvingut de nou</h1>
+                <p>Accedeix al teu compte de ChatIA</p>
+            </div>
+
+            <form id="loginForm" action="/base/login" method="POST">
+
+                <div class="auth-field">
+                    <label for="userName">Usuari</label>
+                    <input type="text" id="userName" name="userName" placeholder="Introdueix el teu usuari">
+                </div>
+
+                <div class="auth-field">
+                    <label for="password">Contrasenya</label>
+                    <input type="password" id="password" name="password" placeholder="Introdueix la teva contrasenya">
+                </div>
+
+                <button type="submit" class="auth-button">Accedir</button>
+
+            </form>
+
+            <p id="message" class="auth-message"><%= error %></p>
+
+            <div class="auth-footer">
+                No tens compte?
+                <a href="/base/register">Crea un compte</a>
+            </div>
+
+        </div>
+
+    </main>
+    <script src="/js/navbar.js" defer></script>
+
+</body>
+</html>

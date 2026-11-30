@@ -1,0 +1,49 @@
+stages:
+  - check
+  - deploy
+
+# verificación antes de test
+check_code:
+  stage: check
+  image: node:22-alpine
+  script:
+    - find app -name "*.js" -exec node --check {} \;
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "merge_request_event"'
+    - if: '$CI_COMMIT_BRANCH == "test"'
+    - if: '$CI_COMMIT_BRANCH == "main"'
+
+# deploy test
+deploy_test:
+  stage: deploy
+  tags:
+    - local
+  script:
+    - cd "/home/a253022sk/Projecte ChatAI/projecte-test"
+    - git pull origin test
+    - docker compose up -d --build
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "test"'
+
+# deploy main
+deploy_prod:
+  stage: deploy
+  tags:
+    - local
+  script:
+    - cd "/home/a253022sk/Projecte ChatAI/projecte-chat-ai-abp"
+    - git pull origin main
+    - docker compose up -d --build
+    - |
+      for i in $(seq 1 10); do
+        if curl -fL http://localhost:8080 -o /dev/null; then
+          echo "Servidor disponible"
+          exit 0
+        fi
+        echo "Esperant el servidor... ($i/10)"
+        sleep 3
+      done
+      echo "Error: el servidor no esta disponible"
+      exit 1
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main"'

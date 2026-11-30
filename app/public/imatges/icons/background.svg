@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.0"
+   width="1920"
+   height="1080"
+   id="svg2999"
+   inkscape:version="0.92.3 (2405546, 2018-03-11)"
+   sodipodi:docname="Flag of Israel (16-9).svg">
+  <metadata
+     id="metadata3011">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs3009" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     id="namedview3007"
+     showgrid="false"
+     fit-margin-right="0"
+     width="1920px"
+     inkscape:zoom="0.43"
+     inkscape:cx="1120.9381"
+     inkscape:cy="232.99693"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g834" />
+  <g
+     id="g834"
+     transform="matrix(1.2,0,0,1.226159,-2.8081e-5,0)"
+     style="fill:#808000;stroke-width:0.61653185">
+    <path
+       id="path814"
+       d="M 0,0 H 1600 V 880.79928 H 0 Z"
+       inkscape:connector-curvature="0"
+       style="fill:#ffffff;stroke-width:0.61653185" />
+    <path
+       id="path816-5"
+       d="M 0,82.586841 H 1600 V 218.456 H 0 Z"
+       inkscape:connector-curvature="0"
+       style="fill:#0038b8;fill-opacity:1;stroke-width:0.61653185" />
+    <path
+       id="path818"
+       d="M 0,661.20313 H 1600 V 797.07227 H 0 Z"
+       inkscape:connector-curvature="0"
+       style="fill:#0038b8;fill-opacity:1;stroke-width:0.61653185" />
+    <path
+       id="path820"
+       d="M 664.95237,519.8818 H 942.22285 L 803.59311,280.31006 Z M 803.58212,599.73869 942.21187,360.16695 H 664.94138 Z"
+       inkscape:connector-curvature="0"
+       style="opacity:1;fill:#ffffff;stroke:#0038b8;stroke-width:30.91485786;stroke-miterlimit:4;stroke-dasharray:none" />
+  </g>
+</svg>
